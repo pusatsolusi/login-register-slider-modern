@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Masuk & Daftar</title>
+    
+     <link rel="stylesheet" href="css/style.css">
+
+</head>
+<body>
+
+<div class="container" id="container">
+    <!-- Form Daftar (Register) -->
+    <div class="form-container sign-up-container">
+        <form action="#">
+            <h1>Buat Akun</h1>
+            <span>Gunakan email anda untuk pendaftaran</span>
+            <input type="text" placeholder="Nama Lengkap" required />
+            <input type="email" placeholder="Email" required />
+            <input type="password" placeholder="Kata Sandi" required />
+            <button type="submit">Daftar</button>
+        </form>
+    </div>
+
+    <!-- Form Masuk (Login) -->
+    <div class="form-container sign-in-container">
+        <form action="#">
+            <h1>Masuk</h1>
+            <span>gunakan akun anda</span>
+            <input type="email" placeholder="Email" required />
+            <input type="password" placeholder="Kata Sandi" required />
+            <a href="#">Lupa kata sandi Anda?</a>
+            <button type="submit">Masuk</button>
+        </form>
+    </div>
+
+    <!-- Overlay Container (Panel Geser) -->
+    <div class="overlay-container">
+        <div class="overlay">
+            <!-- Panel Kiri (Muncul saat mode Daftar) -->
+            <div class="overlay-panel overlay-left">
+                <h1>Selamat Datang!</h1>
+                <p>Untuk tetap terhubung dengan kami, silakan login dengan info pribadi Anda</p>
+                <button class="ghost" id="signIn">Masuk</button>
+            </div>
+            <!-- Panel Kanan (Muncul saat mode Masuk) -->
+            <div class="overlay-panel overlay-right">
+                <h1>Halo, Teman!</h1>
+                <p>Masukkan detail pribadi Anda dan mulailah perjalanan bersama kami</p>
+                <button class="ghost" id="signUp">Daftar</button>
+            </div>
+        </div>
+    </div>
+</div>
+
+
+ <script src="js/login.js"></script>
+
+</body>
+</html>
